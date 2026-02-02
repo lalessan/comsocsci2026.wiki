@@ -16,5 +16,4 @@
 | Apr 21 | Project Assignment A  | Assignment Due                               | Apr   | Tue     |
 | Apr 22 | Lecture 9             | Presentations                                | Apr   | Wed     |
 | Apr 29 | Project Assignment B  | Independent Preparation Work                 | Apr   | Wed     |
-| May 6 | Project Assignment B   | Independent Preparation Work                 | May   | Wed     |
-| May 15 | Project Assignment B  | Assignment Due                               | May   | Fri
+| May 15 | Project Assignment B  | Assignment Due                               | May   | Fri     |
