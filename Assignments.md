@@ -2,7 +2,7 @@
 
 ### <a name="timeline"></a>Timeline
 
-[Assignment 1](https://nbviewer.org/github/lalessan/comsocsci2024/blob/main/assignments/Assignment1.ipynb?flash_cache=True)     
+Assignment 1.    
 Posted: During Lecture 4      
 Due: Tuesday, Mar 3rd, 23:59
 
