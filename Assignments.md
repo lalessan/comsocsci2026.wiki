@@ -12,7 +12,7 @@ Due: Tuesday, Apr 7th, 23:59
 
 
 _Project Assignment A_  
-Slides Due: Tuesday, Apr 21st, 23:59
+Slides Due: Tuesday, Apr 21st, 23:59      
 Presentation: Wednesday, Apr 22nd (in class)
 
 _Project Assignment B_  
