@@ -5,7 +5,6 @@ The final grade is an evaluation of your work in the entire course.
 - **50%** comes from **Assignments 1 and 2**  
 - **50%** comes from the **Final Project (Assignments A and B)**  
 
----
 
 ## Feedback Scale
 
@@ -20,7 +19,6 @@ The grade comes together from the numerical evaluation of each sub-assignment. T
 
 These numbers are intended as feedback. There is no trivial mapping between the standard danish grading scale and the feedback provided as part of the class.
 
----
 
 ## Evaluation Criteria
 
@@ -32,7 +30,6 @@ Grades are based on:
 
 2. Quality of the notebook (clear structure, well-documented code, clear explanations of results)
 
----
 
 ### Final Project (Assignments A & B)
 
@@ -52,13 +49,13 @@ Your notebook should make it easy to understand what you did and why.
 - Is the notebook **well structured and readable**?
 
 #### 3. Use of Network Science
-If you use network analysis, we evaluate how well you use it.
+We evaluate how well you use network science tools
 - Are the **chosen techniques appropriate** for the question?
 - Are they **applied correctly**?
 - Is the analysis **thorough**, rather than just a few basic measures?
 
 #### 4. Use of Text Analysis Methods (if applicable)
-Same idea if you work with text.
+Same idea for the text analysis.
 - Are the **methods suitable** for the problem?
 - Are they **implemented correctly**?
 - Is the analysis **deep enough** to support your conclusions?
